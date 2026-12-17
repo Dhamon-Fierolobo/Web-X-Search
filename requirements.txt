@@ -1,0 +1,4 @@
+﻿requests>=2.31
+python-dotenv>=1.0
+tavily-python>=0.8
+exa-py>=1.0
